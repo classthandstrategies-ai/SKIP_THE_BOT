@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "comcast",
+    "name": "Comcast",
+    "category": "Telecom",
+    "domain": "comcast.com",
+    "phone": "1-800-266-2278",
+    "trick": "Press 0 during the menu",
+    "trickSteps": [
+      "Call the main customer service line",
+      "Wait for the automated menu",
+      "Press 0 to skip to a representative"
+    ],
+    "notes": "Works most of the time. May need to try multiple times.",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "verizon",
+    "name": "Verizon",
+    "category": "Telecom",
+    "domain": "verizon.com",
+    "phone": "1-908-559-4899",
+    "trick": "Say 'Agent' clearly",
+    "trickSteps": [
+      "Call Verizon customer service",
+      "When prompted, say 'Agent' or 'representative'",
+      "Wait for transfer to human"
+    ],
+    "notes": "Voice system recognizes 'Agent' keyword",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "att",
+    "name": "AT&T",
+    "category": "Telecom",
+    "domain": "att.com",
+    "phone": "1-800-331-0500",
+    "trick": "Repeatedly press 0 after main menu",
+    "trickSteps": [
+      "Call AT&T customer service",
+      "Navigate through initial menu",
+      "Press 0 multiple times to reach agent"
+    ],
+    "notes": "May take 2-3 attempts",
+    "avgHoldTime": "7-15 minutes"
+  },
+  {
+    "id": "tmobile",
+    "name": "T-Mobile",
+    "category": "Telecom",
+    "domain": "t-mobile.com",
+    "phone": "1-844-839-4644",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call T-Mobile customer service",
+      "Listen to voice prompts",
+      "Press # to interrupt",
+      "Press 0 to reach representative"
+    ],
+    "notes": "# key bypasses voice recognition",
+    "avgHoldTime": "4-8 minutes"
+  },
+  {
+    "id": "charter",
+    "name": "Charter Communications",
+    "category": "Telecom",
+    "domain": "charter.com",
+    "phone": "1-844-707-7898",
+    "trick": "Wait through menu and press 0",
+    "trickSteps": [
+      "Call Charter customer service",
+      "Let the entire menu play",
+      "Press 0 at the end"
+    ],
+    "notes": "Patience required for full menu playback",
+    "avgHoldTime": "8-14 minutes"
+  },
+  {
+    "id": "boost",
+    "name": "Boost Mobile",
+    "category": "Telecom",
+    "domain": "boostmobile.com",
+    "phone": "1-888-266-8664",
+    "trick": "Say 'Operator'",
+    "trickSteps": [
+      "Call Boost Mobile support",
+      "Say 'Operator' when prompted",
+      "Repeat if necessary"
+    ],
+    "notes": "Works with voice recognition",
+    "avgHoldTime": "3-6 minutes"
+  },
+  {
+    "id": "cricketwireless",
+    "name": "Cricket Wireless",
+    "category": "Telecom",
+    "domain": "cricketwireless.com",
+    "phone": "1-855-274-2542",
+    "trick": "Press 1 then 0 then 0",
+    "trickSteps": [
+      "Call Cricket support line",
+      "Press 1 for English",
+      "Press 0 to skip menu",
+      "Press 0 again for agent"
+    ],
+    "notes": "Sequential key presses bypass system",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "googifi",
+    "name": "Google Fi",
+    "category": "Telecom",
+    "domain": "fi.google.com",
+    "phone": "1-844-839-4644",
+    "trick": "Press * then 0",
+    "trickSteps": [
+      "Call Google Fi support",
+      "Press * to interrupt",
+      "Press 0 for agent"
+    ],
+    "notes": "Tech support route usually quicker",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "simplemoble",
+    "name": "Simple Mobile",
+    "category": "Telecom",
+    "domain": "simplemobileusa.com",
+    "phone": "1-888-839-2622",
+    "trick": "Wait then press 0 0",
+    "trickSteps": [
+      "Call Simple Mobile customer service",
+      "Listen to initial menu",
+      "Press 0",
+      "Press 0 again when prompted"
+    ],
+    "notes": "Double press works most effectively",
+    "avgHoldTime": "4-7 minutes"
+  },
+  {
+    "id": "uscc",
+    "name": "US Cellular",
+    "category": "Telecom",
+    "domain": "uscellular.com",
+    "phone": "1-888-944-9400",
+    "trick": "Press 0 immediately",
+    "trickSteps": [
+      "Call US Cellular support",
+      "At the first prompt, press 0",
+      "Wait for agent"
+    ],
+    "notes": "Early press sometimes works",
+    "avgHoldTime": "6-11 minutes"
+  },
+  {
+    "id": "united",
+    "name": "United Airlines",
+    "category": "Airlines",
+    "domain": "united.com",
+    "phone": "1-800-864-8331",
+    "trick": "Say 'Agent' clearly",
+    "trickSteps": [
+      "Call United customer service",
+      "Say 'Agent' when prompted by voice system",
+      "Wait for transfer to human representative"
+    ],
+    "notes": "Voice recognition system responds to 'Agent' keyword",
+    "avgHoldTime": "8-15 minutes"
+  },
+  {
+    "id": "delta",
+    "name": "Delta Air Lines",
+    "category": "Airlines",
+    "domain": "delta.com",
+    "phone": "1-800-221-1212",
+    "trick": "Press # during voice prompts",
+    "trickSteps": [
+      "Call Delta customer service",
+      "Press # key to interrupt voice prompts",
+      "Request agent"
+    ],
+    "notes": "# key bypasses voice recognition",
+    "avgHoldTime": "10-18 minutes"
+  },
+  {
+    "id": "southwest",
+    "name": "Southwest Airlines",
+    "category": "Airlines",
+    "domain": "southwest.com",
+    "phone": "1-800-435-9792",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call Southwest customer service",
+      "Say 'Agent' when prompted",
+      "Or press 0 if voice doesn't work"
+    ],
+    "notes": "Dual approach increases success",
+    "avgHoldTime": "5-12 minutes"
+  },
+  {
+    "id": "american",
+    "name": "American Airlines",
+    "category": "Airlines",
+    "domain": "aa.com",
+    "phone": "1-800-433-7300",
+    "trick": "Repeatedly say 'Agent'",
+    "trickSteps": [
+      "Call American customer service",
+      "Say 'Agent' at each prompt",
+      "Repeat multiple times if needed"
+    ],
+    "notes": "Persistence pays off",
+    "avgHoldTime": "12-20 minutes"
+  },
+  {
+    "id": "frontier",
+    "name": "Frontier Airlines",
+    "category": "Airlines",
+    "domain": "flyfrontier.com",
+    "phone": "1-801-401-9000",
+    "trick": "Press 1 then say 'Agent'",
+    "trickSteps": [
+      "Call Frontier support",
+      "Press 1 for English",
+      "Say 'Agent' or press 0"
+    ],
+    "notes": "Budget airline routing may vary",
+    "avgHoldTime": "4-10 minutes"
+  },
+  {
+    "id": "jetblue",
+    "name": "JetBlue Airways",
+    "category": "Airlines",
+    "domain": "jetblue.com",
+    "phone": "1-800-960-0015",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call JetBlue customer service",
+      "Press 1 for English",
+      "Press 0 for agent"
+    ],
+    "notes": "Menu structure is consistent",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "alaska",
+    "name": "Alaska Airlines",
+    "category": "Airlines",
+    "domain": "alaskaair.com",
+    "phone": "1-800-252-7522",
+    "trick": "Say 'Representative'",
+    "trickSteps": [
+      "Call Alaska Airlines",
+      "Say 'Representative' to voice system",
+      "Wait for connection"
+    ],
+    "notes": "Specific keyword recognition",
+    "avgHoldTime": "7-13 minutes"
+  },
+  {
+    "id": "spirit",
+    "name": "Spirit Airlines",
+    "category": "Airlines",
+    "domain": "spirit.com",
+    "phone": "1-801-401-2222",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Spirit Airlines",
+      "Press # to bypass voice menu",
+      "Press 0 for agent"
+    ],
+    "notes": "Low-cost carrier, expect longer waits",
+    "avgHoldTime": "15-25 minutes"
+  },
+  {
+    "id": "allegiant",
+    "name": "Allegiant Air",
+    "category": "Airlines",
+    "domain": "allegiantair.com",
+    "phone": "1-702-505-8888",
+    "trick": "Wait through menu then press 0",
+    "trickSteps": [
+      "Call Allegiant Air",
+      "Let entire menu play",
+      "Press 0 at the very end"
+    ],
+    "notes": "Ultra low-cost carrier, difficult IVR",
+    "avgHoldTime": "20-30 minutes"
+  },
+  {
+    "id": "hawaiian",
+    "name": "Hawaiian Airlines",
+    "category": "Airlines",
+    "domain": "hawaiianairlines.com",
+    "phone": "1-800-367-5250",
+    "trick": "Say 'Operator'",
+    "trickSteps": [
+      "Call Hawaiian Airlines",
+      "Say 'Operator' clearly",
+      "Request agent for rebooking"
+    ],
+    "notes": "Regional carrier, good customer service",
+    "avgHoldTime": "8-14 minutes"
+  },
+  {
+    "id": "bankofamerica",
+    "name": "Bank of America",
+    "category": "Banks",
+    "domain": "bankofamerica.com",
+    "phone": "1-800-432-1000",
+    "trick": "Repeatedly press 0",
+    "trickSteps": [
+      "Call the customer service number on your card",
+      "When menu appears, press 0 repeatedly",
+      "You should be transferred to an agent"
+    ],
+    "notes": "May take 2-3 attempts",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "chase",
+    "name": "Chase Bank",
+    "category": "Banks",
+    "domain": "chase.com",
+    "phone": "1-800-935-9935",
+    "trick": "Press 0 at first opportunity",
+    "trickSteps": [
+      "Call Chase customer service",
+      "Press 0 immediately at first menu",
+      "Wait for routing"
+    ],
+    "notes": "Fast-tracked agent bypass",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "wellsfargo",
+    "name": "Wells Fargo",
+    "category": "Banks",
+    "domain": "wellsfargo.com",
+    "phone": "1-800-869-3557",
+    "trick": "Say 'representative'",
+    "trickSteps": [
+      "Call Wells Fargo support",
+      "Say 'representative' at voice prompt",
+      "Wait for transfer"
+    ],
+    "notes": "Voice recognition works well here",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "citi",
+    "name": "Citibank",
+    "category": "Banks",
+    "domain": "citibank.com",
+    "phone": "1-800-950-5114",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Citi customer service",
+      "Press # to interrupt",
+      "Press 0 for agent"
+    ],
+    "notes": "Bypass code works effectively",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "amex",
+    "name": "American Express",
+    "category": "Banks",
+    "domain": "americanexpress.com",
+    "phone": "1-800-528-4800",
+    "trick": "Press 0 repeatedly during menu",
+    "trickSteps": [
+      "Call American Express",
+      "Press 0 multiple times",
+      "Agent will respond"
+    ],
+    "notes": "Premium customer service, responsive",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "capitalone",
+    "name": "Capital One",
+    "category": "Banks",
+    "domain": "capitalone.com",
+    "phone": "1-800-481-2287",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Capital One",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Direct routing available",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "usbank",
+    "name": "US Bank",
+    "category": "Banks",
+    "domain": "usbank.com",
+    "phone": "1-800-872-2657",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call US Bank customer service",
+      "Say 'Agent' to voice system",
+      "Or press 0 if voice doesn't respond"
+    ],
+    "notes": "Dual bypass technique",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "discoverybank",
+    "name": "Discover Bank",
+    "category": "Banks",
+    "domain": "discover.com",
+    "phone": "1-800-347-2683",
+    "trick": "Press 0 during voice menu",
+    "trickSteps": [
+      "Call Discover customer service",
+      "Press 0 during voice prompts",
+      "Wait for agent"
+    ],
+    "notes": "Usually quick connection",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "ally",
+    "name": "Ally Bank",
+    "category": "Banks",
+    "domain": "ally.com",
+    "phone": "1-877-925-5955",
+    "trick": "Press # then say 'agent'",
+    "trickSteps": [
+      "Call Ally Bank",
+      "Press # to interrupt prompts",
+      "Say 'agent' or press 0"
+    ],
+    "notes": "Online-first bank with good support",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "statefarm",
+    "name": "State Farm",
+    "category": "Insurance",
+    "domain": "statefarm.com",
+    "phone": "1-855-733-8267",
+    "trick": "Wait through entire menu and press 0",
+    "trickSteps": [
+      "Call State Farm customer service",
+      "Listen to the complete menu",
+      "Press 0 at the end"
+    ],
+    "notes": "Patience required for full menu playback",
+    "avgHoldTime": "4-7 minutes"
+  },
+  {
+    "id": "allstate",
+    "name": "Allstate",
+    "category": "Insurance",
+    "domain": "allstate.com",
+    "phone": "1-800-255-7828",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call Allstate customer service",
+      "Press 0 immediately",
+      "Or say 'Agent' to voice system"
+    ],
+    "notes": "Multiple bypass options available",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "geico",
+    "name": "GEICO",
+    "category": "Insurance",
+    "domain": "geico.com",
+    "phone": "1-800-841-3000",
+    "trick": "Press 0 repeatedly",
+    "trickSteps": [
+      "Call GEICO customer service",
+      "Press 0 multiple times",
+      "Agent will answer"
+    ],
+    "notes": "May require 2-4 presses",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "progressive",
+    "name": "Progressive",
+    "category": "Insurance",
+    "domain": "progressive.com",
+    "phone": "1-866-385-8364",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Progressive customer service",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Consistent menu structure",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "amica",
+    "name": "Amica Mutual",
+    "category": "Insurance",
+    "domain": "amica.com",
+    "phone": "1-800-242-6422",
+    "trick": "Say 'representative'",
+    "trickSteps": [
+      "Call Amica Mutual",
+      "Say 'representative' clearly",
+      "Wait for agent connection"
+    ],
+    "notes": "Mutual company with strong service",
+    "avgHoldTime": "3-6 minutes"
+  },
+  {
+    "id": "libertymutual",
+    "name": "Liberty Mutual",
+    "category": "Insurance",
+    "domain": "libertymutual.com",
+    "phone": "1-800-877-1600",
+    "trick": "Press # to interrupt",
+    "trickSteps": [
+      "Call Liberty Mutual",
+      "Press # key during voice menu",
+      "Request agent"
+    ],
+    "notes": "Major carrier, responsive IVR",
+    "avgHoldTime": "5-11 minutes"
+  },
+  {
+    "id": "travelers",
+    "name": "Travelers Insurance",
+    "category": "Insurance",
+    "domain": "travelers.com",
+    "phone": "1-800-252-4633",
+    "trick": "Press 0 at main menu",
+    "trickSteps": [
+      "Call Travelers support",
+      "Press 0 immediately",
+      "Wait for routing"
+    ],
+    "notes": "Large insurer, decent wait times",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "esurance",
+    "name": "esurance",
+    "category": "Insurance",
+    "domain": "esurance.com",
+    "phone": "1-800-378-7263",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call esurance customer service",
+      "Press 1 for English",
+      "Press 0 for agent"
+    ],
+    "notes": "Digital-first insurance company",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "usaa",
+    "name": "USAA Insurance",
+    "category": "Insurance",
+    "domain": "usaa.com",
+    "phone": "1-800-531-8722",
+    "trick": "Press 0 or say 'Representative'",
+    "trickSteps": [
+      "Call USAA customer service",
+      "Press 0 immediately",
+      "Or say 'Representative'"
+    ],
+    "notes": "Military members get excellent service",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "fedex",
+    "name": "FedEx",
+    "category": "Delivery/Shipping",
+    "domain": "fedex.com",
+    "phone": "1-800-463-3339",
+    "trick": "Mash # key",
+    "trickSteps": [
+      "Call FedEx customer service",
+      "Press # repeatedly when prompted",
+      "Agent will answer"
+    ],
+    "notes": "The # key bypasses automated system",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "ups",
+    "name": "UPS",
+    "category": "Delivery/Shipping",
+    "domain": "ups.com",
+    "phone": "1-800-742-5877",
+    "trick": "Press 0 during menu",
+    "trickSteps": [
+      "Call UPS customer service",
+      "Press 0 at the menu",
+      "Wait for representative"
+    ],
+    "notes": "Large shipping carrier",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "usps",
+    "name": "USPS (United States Postal Service)",
+    "category": "Delivery/Shipping",
+    "domain": "usps.com",
+    "phone": "1-800-275-8777",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call USPS customer service",
+      "Press 0 to skip menu",
+      "Or say 'Agent' to voice system"
+    ],
+    "notes": "Government postal service",
+    "avgHoldTime": "8-15 minutes"
+  },
+  {
+    "id": "dhl",
+    "name": "DHL Express",
+    "category": "Delivery/Shipping",
+    "domain": "dhl.com",
+    "phone": "1-800-225-5345",
+    "trick": "Press 0 repeatedly",
+    "trickSteps": [
+      "Call DHL customer service",
+      "Press 0 multiple times",
+      "Agent will respond"
+    ],
+    "notes": "International shipping specialist",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "amazonlogistics",
+    "name": "Amazon Logistics",
+    "category": "Delivery/Shipping",
+    "domain": "amazon.com",
+    "phone": "1-888-280-4331",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call Amazon customer service",
+      "Say 'Agent' at voice prompt",
+      "Or press 0 to skip menu"
+    ],
+    "notes": "Amazon's in-house delivery service",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "ontrac",
+    "name": "OnTrac",
+    "category": "Delivery/Shipping",
+    "domain": "ontrac.com",
+    "phone": "1-602-633-4627",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call OnTrac customer service",
+      "Press # to interrupt voice menu",
+      "Press 0 for agent"
+    ],
+    "notes": "Regional carrier in western US",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "lasership",
+    "name": "LaserShip",
+    "category": "Delivery/Shipping",
+    "domain": "lasership.com",
+    "phone": "1-844-839-0005",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call LaserShip",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Same-day delivery specialist",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "xpo",
+    "name": "XPO Logistics",
+    "category": "Delivery/Shipping",
+    "domain": "xpo.com",
+    "phone": "1-844-579-4742",
+    "trick": "Press 0 at main menu",
+    "trickSteps": [
+      "Call XPO Logistics",
+      "Press 0 during initial greeting",
+      "Wait for routing"
+    ],
+    "notes": "Enterprise shipping solutions",
+    "avgHoldTime": "4-8 minutes"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "category": "Retail/Tech",
+    "domain": "amazon.com",
+    "phone": "1-888-280-4331",
+    "trick": "Say 'Agent' at voice menu",
+    "trickSteps": [
+      "Call Amazon customer service",
+      "Listen to voice menu",
+      "Say 'Agent' or 'Representative'",
+      "Wait for transfer"
+    ],
+    "notes": "Voice system responsive to keywords",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "category": "Retail/Tech",
+    "domain": "apple.com",
+    "phone": "1-800-275-2273",
+    "trick": "Press 0 repeatedly or say 'agent'",
+    "trickSteps": [
+      "Call Apple support",
+      "Press 0 multiple times",
+      "Or say 'agent' at voice prompt"
+    ],
+    "notes": "Premium tech support available",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "category": "Retail/Tech",
+    "domain": "microsoft.com",
+    "phone": "1-800-642-7676",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call Microsoft support",
+      "Say 'Agent' at voice system",
+      "Or press 0 to reach human"
+    ],
+    "notes": "Technical support priority",
+    "avgHoldTime": "5-12 minutes"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "category": "Retail/Tech",
+    "domain": "google.com",
+    "phone": "1-844-233-2033",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Google support",
+      "Press 1 for English",
+      "Press 0 for agent"
+    ],
+    "notes": "Tech company support",
+    "avgHoldTime": "4-10 minutes"
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart",
+    "category": "Retail/Tech",
+    "domain": "walmart.com",
+    "phone": "1-800-925-6278",
+    "trick": "Press 0 or say 'Customer Service'",
+    "trickSteps": [
+      "Call Walmart customer service",
+      "Press 0 at menu",
+      "Or say 'Customer Service'"
+    ],
+    "notes": "Large retail chain",
+    "avgHoldTime": "4-10 minutes"
+  },
+  {
+    "id": "bestbuy",
+    "name": "Best Buy",
+    "category": "Retail/Tech",
+    "domain": "bestbuy.com",
+    "phone": "1-888-237-8289",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call Best Buy customer service",
+      "Press 0 to skip menu",
+      "Or say 'Agent' at voice prompt"
+    ],
+    "notes": "Electronics retailer",
+    "avgHoldTime": "5-11 minutes"
+  },
+  {
+    "id": "target",
+    "name": "Target",
+    "category": "Retail/Tech",
+    "domain": "target.com",
+    "phone": "1-800-440-0680",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Target customer service",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "General retailer",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "costco",
+    "name": "Costco",
+    "category": "Retail/Tech",
+    "domain": "costco.com",
+    "phone": "1-800-992-2683",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call Costco customer service",
+      "Press 0 at menu",
+      "Or say 'Agent' clearly"
+    ],
+    "notes": "Membership warehouse club",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "ebay",
+    "name": "eBay",
+    "category": "Retail/Tech",
+    "domain": "ebay.com",
+    "phone": "1-866-961-9253",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call eBay customer service",
+      "Press # to interrupt prompts",
+      "Press 0 for agent"
+    ],
+    "notes": "Online marketplace",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "comcast-utility",
+    "name": "Comcast Xfinity (Utilities)",
+    "category": "Utilities",
+    "domain": "xfinity.com",
+    "phone": "1-800-266-2278",
+    "trick": "Press 0 during menu",
+    "trickSteps": [
+      "Call Xfinity customer service",
+      "Press 0 to reach agent",
+      "Wait for routing"
+    ],
+    "notes": "Internet and cable utility",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "spectrum",
+    "name": "Spectrum (Charter Utilities)",
+    "category": "Utilities",
+    "domain": "spectrum.com",
+    "phone": "1-844-707-7898",
+    "trick": "Press 0 repeatedly",
+    "trickSteps": [
+      "Call Spectrum customer service",
+      "Press 0 multiple times",
+      "Agent will respond"
+    ],
+    "notes": "Cable and internet provider",
+    "avgHoldTime": "8-15 minutes"
+  },
+  {
+    "id": "att-utilities",
+    "name": "AT&T U-verse (Utilities)",
+    "category": "Utilities",
+    "domain": "att.com",
+    "phone": "1-800-331-0500",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call AT&T U-verse support",
+      "Press 0 immediately",
+      "Or say 'Agent' at prompt"
+    ],
+    "notes": "Internet and TV service",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "suddenlink",
+    "name": "Suddenlink",
+    "category": "Utilities",
+    "domain": "suddenlink.com",
+    "phone": "1-877-750-4368",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Suddenlink support",
+      "Press # to interrupt",
+      "Press 0 for agent"
+    ],
+    "notes": "Regional cable provider",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "verizon-fios",
+    "name": "Verizon Fios",
+    "category": "Utilities",
+    "domain": "verizon.com",
+    "phone": "1-908-559-4899",
+    "trick": "Say 'Agent' at voice menu",
+    "trickSteps": [
+      "Call Verizon Fios support",
+      "Say 'Agent' when prompted",
+      "Wait for transfer"
+    ],
+    "notes": "Fiber optic internet service",
+    "avgHoldTime": "4-8 minutes"
+  },
+  {
+    "id": "optimum",
+    "name": "Optimum (Altice)",
+    "category": "Utilities",
+    "domain": "optimum.com",
+    "phone": "1-866-200-7323",
+    "trick": "Press 0 or say 'Representative'",
+    "trickSteps": [
+      "Call Optimum customer service",
+      "Press 0 during menu",
+      "Or say 'Representative'"
+    ],
+    "notes": "Regional internet provider",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "twc",
+    "name": "Time Warner Cable (Spectrum)",
+    "category": "Utilities",
+    "domain": "spectrum.com",
+    "phone": "1-844-707-7898",
+    "trick": "Press # repeatedly",
+    "trickSteps": [
+      "Call Time Warner Cable",
+      "Press # multiple times",
+      "Agent will pick up"
+    ],
+    "notes": "Now branded as Spectrum",
+    "avgHoldTime": "7-13 minutes"
+  },
+  {
+    "id": "starry",
+    "name": "Starry",
+    "category": "Utilities",
+    "domain": "starry.com",
+    "phone": "1-844-382-7799",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Starry support",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Fixed wireless internet provider",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "expedia",
+    "name": "Expedia",
+    "category": "Travel",
+    "domain": "expedia.com",
+    "phone": "1-888-397-3473",
+    "trick": "Press 0 at main menu",
+    "trickSteps": [
+      "Call Expedia customer service",
+      "Press 0 immediately",
+      "Wait for agent routing"
+    ],
+    "notes": "Online travel booking",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "booking",
+    "name": "Booking.com",
+    "category": "Travel",
+    "domain": "booking.com",
+    "phone": "1-888-516-0607",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call Booking.com support",
+      "Say 'Agent' at voice prompt",
+      "Or press 0 for agent"
+    ],
+    "notes": "Hotel booking platform",
+    "avgHoldTime": "4-10 minutes"
+  },
+  {
+    "id": "kayak",
+    "name": "Kayak",
+    "category": "Travel",
+    "domain": "kayak.com",
+    "phone": "1-855-529-5293",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Kayak support",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Travel comparison site",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "trivago",
+    "name": "Trivago",
+    "category": "Travel",
+    "domain": "trivago.com",
+    "phone": "1-888-738-7244",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Trivago customer service",
+      "Press # to bypass prompts",
+      "Press 0 for agent"
+    ],
+    "notes": "Hotel comparison website",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "marriott",
+    "name": "Marriott Hotels",
+    "category": "Travel",
+    "domain": "marriott.com",
+    "phone": "1-888-236-2427",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call Marriott customer service",
+      "Press 0 at menu",
+      "Or say 'Agent' at voice prompt"
+    ],
+    "notes": "Major hotel chain",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "hilton",
+    "name": "Hilton Hotels",
+    "category": "Travel",
+    "domain": "hilton.com",
+    "phone": "1-855-445-8667",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Hilton reservations",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Large hotel chain",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "hyatt",
+    "name": "Hyatt Hotels",
+    "category": "Travel",
+    "domain": "hyatt.com",
+    "phone": "1-888-492-8847",
+    "trick": "Press 0 or say 'Reservations'",
+    "trickSteps": [
+      "Call Hyatt reservations",
+      "Press 0 to skip menu",
+      "Or say 'Reservations' clearly"
+    ],
+    "notes": "Luxury hotel chain",
+    "avgHoldTime": "2-5 minutes"
+  },
+  {
+    "id": "hertz",
+    "name": "Hertz Car Rental",
+    "category": "Travel",
+    "domain": "hertz.com",
+    "phone": "1-800-654-3131",
+    "trick": "Press 0 repeatedly",
+    "trickSteps": [
+      "Call Hertz customer service",
+      "Press 0 multiple times",
+      "Agent will answer"
+    ],
+    "notes": "Major car rental company",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "avis",
+    "name": "Avis Car Rental",
+    "category": "Travel",
+    "domain": "avis.com",
+    "phone": "1-800-331-1212",
+    "trick": "Say 'Agent' or press 0",
+    "trickSteps": [
+      "Call Avis customer service",
+      "Say 'Agent' at voice menu",
+      "Or press 0 for agent"
+    ],
+    "notes": "Major rental company",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "enterprise",
+    "name": "Enterprise Car Rental",
+    "category": "Travel",
+    "domain": "enterprise.com",
+    "phone": "1-855-266-9289",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Enterprise customer service",
+      "Press # to interrupt voice menu",
+      "Press 0 for agent"
+    ],
+    "notes": "Large rental company",
+    "avgHoldTime": "2-6 minutes"
+  },
+  {
+    "id": "cvs",
+    "name": "CVS Health",
+    "category": "Healthcare",
+    "domain": "cvs.com",
+    "phone": "1-800-746-7287",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call CVS pharmacy",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Pharmacy and health retailer",
+    "avgHoldTime": "3-7 minutes"
+  },
+  {
+    "id": "walgreens",
+    "name": "Walgreens",
+    "category": "Healthcare",
+    "domain": "walgreens.com",
+    "phone": "1-877-289-7243",
+    "trick": "Press 0 or say 'Pharmacist'",
+    "trickSteps": [
+      "Call Walgreens",
+      "Press 0 during menu",
+      "Or say 'Pharmacist'"
+    ],
+    "notes": "Pharmacy chain",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "unitedhealth",
+    "name": "United Health Group",
+    "category": "Healthcare",
+    "domain": "unitedhealthgroup.com",
+    "phone": "1-800-842-3585",
+    "trick": "Press 0 or say 'Representative'",
+    "trickSteps": [
+      "Call UnitedHealth customer service",
+      "Press 0 at main menu",
+      "Or say 'Representative'"
+    ],
+    "notes": "Major health insurance provider",
+    "avgHoldTime": "5-12 minutes"
+  },
+  {
+    "id": "cigna",
+    "name": "Cigna Health",
+    "category": "Healthcare",
+    "domain": "cigna.com",
+    "phone": "1-800-244-6224",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Cigna health services",
+      "Press # to interrupt",
+      "Press 0 for agent"
+    ],
+    "notes": "Health insurance company",
+    "avgHoldTime": "4-10 minutes"
+  },
+  {
+    "id": "aetna",
+    "name": "Aetna",
+    "category": "Healthcare",
+    "domain": "aetna.com",
+    "phone": "1-800-268-3862",
+    "trick": "Press 0 repeatedly during menu",
+    "trickSteps": [
+      "Call Aetna customer service",
+      "Press 0 multiple times",
+      "Agent will respond"
+    ],
+    "notes": "Health insurance provider",
+    "avgHoldTime": "6-11 minutes"
+  },
+  {
+    "id": "humana",
+    "name": "Humana",
+    "category": "Healthcare",
+    "domain": "humana.com",
+    "phone": "1-800-448-6262",
+    "trick": "Press 1 then 0",
+    "trickSteps": [
+      "Call Humana health services",
+      "Press 1 for English",
+      "Press 0 for representative"
+    ],
+    "notes": "Medicare and health insurance",
+    "avgHoldTime": "5-10 minutes"
+  },
+  {
+    "id": "mckesson",
+    "name": "McKesson Pharmacy",
+    "category": "Healthcare",
+    "domain": "mckesson.com",
+    "phone": "1-877-486-2722",
+    "trick": "Say 'Pharmacy' or press 0",
+    "trickSteps": [
+      "Call McKesson pharmacy",
+      "Say 'Pharmacy' at voice prompt",
+      "Or press 0 for agent"
+    ],
+    "notes": "Pharmacy distribution company",
+    "avgHoldTime": "3-8 minutes"
+  },
+  {
+    "id": "anthem",
+    "name": "Anthem Blue Cross",
+    "category": "Healthcare",
+    "domain": "anthem.com",
+    "phone": "1-800-810-2583",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call Anthem Blue Cross",
+      "Press 0 at menu",
+      "Or say 'Agent' clearly"
+    ],
+    "notes": "Major health insurance provider",
+    "avgHoldTime": "6-12 minutes"
+  },
+  {
+    "id": "kaiser",
+    "name": "Kaiser Permanente",
+    "category": "Healthcare",
+    "domain": "kaiserpermanente.org",
+    "phone": "1-800-464-4000",
+    "trick": "Press # then 0",
+    "trickSteps": [
+      "Call Kaiser Permanente",
+      "Press # to interrupt voice system",
+      "Press 0 for representative"
+    ],
+    "notes": "Large health organization",
+    "avgHoldTime": "4-9 minutes"
+  },
+  {
+    "id": "medicaid",
+    "name": "Medicaid (State Services)",
+    "category": "Government",
+    "domain": "medicaid.gov",
+    "phone": "1-877-696-6775",
+    "trick": "Press 0 or wait for agent",
+    "trickSteps": [
+      "Call Medicaid customer service",
+      "Press 0 at main menu",
+      "Wait for state representative"
+    ],
+    "notes": "Government health program",
+    "avgHoldTime": "10-20 minutes"
+  },
+  {
+    "id": "medicare",
+    "name": "Medicare",
+    "category": "Government",
+    "domain": "medicare.gov",
+    "phone": "1-800-633-4227",
+    "trick": "Press 0 repeatedly or say 'Agent'",
+    "trickSteps": [
+      "Call Medicare customer service",
+      "Press 0 multiple times",
+      "Or say 'Agent' at voice prompt"
+    ],
+    "notes": "Federal health insurance for seniors",
+    "avgHoldTime": "8-18 minutes"
+  },
+  {
+    "id": "irs",
+    "name": "IRS (Internal Revenue Service)",
+    "category": "Government",
+    "domain": "irs.gov",
+    "phone": "1-800-829-1040",
+    "trick": "Press 0 or wait through menu",
+    "trickSteps": [
+      "Call IRS customer service",
+      "Press 0 to reach agent",
+      "Or wait through entire menu"
+    ],
+    "notes": "Tax agency, expect long waits",
+    "avgHoldTime": "20-45 minutes"
+  },
+  {
+    "id": "ssa",
+    "name": "Social Security Administration",
+    "category": "Government",
+    "domain": "ssa.gov",
+    "phone": "1-800-772-1213",
+    "trick": "Press 0 repeatedly",
+    "trickSteps": [
+      "Call Social Security",
+      "Press 0 multiple times",
+      "Agent will eventually answer"
+    ],
+    "notes": "Federal benefit agency, very busy",
+    "avgHoldTime": "15-30 minutes"
+  },
+  {
+    "id": "dmv",
+    "name": "DMV (State Motor Vehicle)",
+    "category": "Government",
+    "domain": "dmv.org",
+    "phone": "1-888-739-5368",
+    "trick": "Press 0 or say 'Agent'",
+    "trickSteps": [
+      "Call DMV customer service line",
+      "Press 0 at menu",
+      "Or say 'Agent' for representative"
+    ],
+    "notes": "State motor vehicle agency",
+    "avgHoldTime": "12-25 minutes"
+  },
+  {
+    "id": "unemployment",
+    "name": "State Unemployment Services",
+    "category": "Government",
+    "domain": "unemployment.org",
+    "phone": "1-888-669-6562",
+    "trick": "Press 0 or wait through menu",
+    "trickSteps": [
+      "Call state unemployment office",
+      "Press 0 to reach agent",
+      "Or wait through voice prompts"
+    ],
+    "notes": "State benefits program",
+    "avgHoldTime": "25-60 minutes"
+  },
+  {
+    "id": "veterans",
+    "name": "VA (Veterans Affairs)",
+    "category": "Government",
+    "domain": "va.gov",
+    "phone": "1-800-273-8255",
+    "trick": "Press 0 or say 'Representative'",
+    "trickSteps": [
+      "Call Veterans Affairs",
+      "Press 0 at menu",
+      "Or say 'Representative' clearly"
+    ],
+    "notes": "Federal veterans benefits",
+    "avgHoldTime": "10-20 minutes"
+  }
+]

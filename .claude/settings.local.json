@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Read(//private/tmp/skip-the-bot-fresh-test-5jYD/**)",
+      "Bash(rsync -av --exclude=node_modules --exclude=dist --exclude=.git \"/Users/geetu/Claude 6/\" .)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(kill %1)",
+      "Bash(wait)",
+      "Bash(pkill -f \"vite preview\")",
+      "Bash(npm list *)",
+      "Bash(shasum -a 256 dist/index.html dist/assets/*)",
+      "Bash(shasum -a 256 \"/Users/geetu/Claude 6/dist/index.html\" \"/Users/geetu/Claude 6/dist/assets/\"*)",
+      "Bash(npm ls *)",
+      "Bash(node -e ' *)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)"
+    ]
+  }
+}
