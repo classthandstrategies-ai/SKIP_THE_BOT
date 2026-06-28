@@ -1,9 +1,24 @@
-# Skip The Bot
+# Skip The Bot 🤖
 
-Reach a human on customer-service phone lines — free, no login, no ads.
+> Stop screaming at phone trees. Get a human.
 
-![CI](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/actions/workflows/ci.yml/badge.svg)
+A free, searchable directory of exactly how to skip the automated menu and reach a real person at 89+ companies — no login, no ads, no premium tier.
+
+Think [justdeleteme.xyz](https://justdeleteme.xyz) but for customer service hold music.
+
+---
+
+[![CI](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/actions/workflows/ci.yml/badge.svg)](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/actions/workflows/ci.yml)
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/classthandstrategies-ai/SKIP_THE_BOT)
+[![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+<!-- Screenshot placeholder — add your own once deployed -->
+<!-- ![Skip The Bot screenshot](screenshot.png) -->
+
+**[Live demo →](#)** · **[Report a bug](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=bug_report.md)** · **[Suggest a company](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=suggest_company.md)**
+
+---
 
 ## Features
 
