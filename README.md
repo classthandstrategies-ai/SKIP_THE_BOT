@@ -1,100 +1,129 @@
-# Skip The Bot 🤖
+# Skip The Bot
 
-> Stop screaming at phone trees. Get a human.
-
-A free, searchable directory of exactly how to skip the automated menu and reach a real person at 89+ companies — no login, no ads, no premium tier.
-
-Think [justdeleteme.xyz](https://justdeleteme.xyz) but for customer service hold music.
-
----
+**Skip the robot. Reach a human on customer-service phone lines — free, no login, no ads.**
 
 [![CI](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/actions/workflows/ci.yml/badge.svg)](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/actions/workflows/ci.yml)
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/classthandstrategies-ai/SKIP_THE_BOT)
 [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE)
+[![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white)](https://react.dev)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38BDF8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-<!-- Screenshot placeholder — add your own once deployed -->
-<!-- ![Skip The Bot screenshot](screenshot.png) -->
-
-**[Live demo →](#)** · **[Report a bug](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=bug_report.md)** · **[Suggest a company](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=suggest_company.md)**
+[Report a bug](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=bug_report.md) ·
+[Suggest a company](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=suggest_company.md)
 
 ---
+
+## What is this
+
+Skip The Bot is a static, searchable directory of the exact tricks people use to get past automated phone menus and reach a real human at customer service. No account, no ads, no backend — just a curated JSON dataset rendered as a single React page.
+
+The directory currently ships with **89 companies** across **10 categories**: Telecom, Airlines, Banks, Insurance, Delivery/Shipping, Retail/Tech, Utilities, Travel, Healthcare, and Government.
 
 ## Features
 
-- **Searchable Directory** — Quickly find the phone number you need
-- **Category Filters** — Browse by company type (airlines, banks, utilities, etc.)
-- **Tap-to-Call** — Direct phone links for seamless calling
-- **Expandable Details** — View hold time estimates and special tricks to reach a human
-- **Accuracy Disclaimer** — All information provided as-is; verify before calling
-- **Community Sourced** — Tips and tricks from real user experiences
+- **Search** — filter the directory by company name or trick text (`src/components/SearchBar.jsx`)
+- **Category chips** — narrow results to one of 10 categories at a time (`src/components/CategoryChips.jsx`)
+- **Expandable company rows** — tap a company to reveal step-by-step instructions, phone number, notes, and an average hold-time estimate (`src/components/CompanyRow.jsx`)
+- **Tap-to-call links** — phone numbers are rendered as `tel:` links for one-tap calling on mobile
+- **Logo badges** — company logos are fetched from Clearbit's logo API at runtime, with a 5-second timeout and a graceful fallback to initials if the logo fails to load (`src/components/LogoBadge.jsx`)
+- **Suggestion form** — a front-end form for proposing a new company/trick (`src/components/SuggestForm.jsx`). It currently validates input and resets on submit but does not persist anywhere; use a PR or the "Suggest a company" issue template to actually add data
+- **Accuracy disclaimer** — the footer notes that tips are community-sourced and may be outdated
 
 ## Tech Stack
 
-- **React 18** — Modern UI framework
-- **Vite** — Lightning-fast build tool
-- **Tailwind CSS v4** — Utility-first styling
-- **Fonts** — Playfair Display + system fonts
+| Layer | Choice |
+|---|---|
+| UI | React 18 |
+| Build tool | Vite 6 |
+| Styling | Tailwind CSS v4 (`@tailwindcss/vite`), custom design tokens in `src/index.css` / `theme.css` |
+| Data | Static JSON (`src/data/companies.json`), no backend or database |
+| Linting / formatting | ESLint 9, Prettier 3 |
+| CI | GitHub Actions — runs `npm run lint` and `npm run build` on every push/pull request to `main` |
+| Deployment target | Vercel (`vercel.json` included) |
 
 ## Prerequisites
 
-- Node 20+
+- Node.js 20.x (matches the version used in CI)
 - npm
 
 ## Installation
 
 ```bash
-# Clone the repository
 git clone https://github.com/classthandstrategies-ai/SKIP_THE_BOT.git
 cd SKIP_THE_BOT
-
-# Install dependencies
 npm install
+```
 
-# Start development server
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the Vite dev server with hot reload |
+| `npm run build` | Type-check-free production build, output to `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Run ESLint over the project |
+| `npm run format` | Run Prettier over `src/**/*.{js,jsx,css}` |
+
+Run the dev server and open the URL Vite prints in the terminal:
+
+```bash
 npm run dev
 ```
 
-## Environment
-
-No environment variables required — fully static app.
+No environment variables are required — this is a fully static, client-side app.
 
 ## Usage
 
-1. **Search** — Use the search bar to find a company by name
-2. **Filter** — Select a category to narrow results
-3. **Expand** — Click on a company card to view phone number, hold time estimate, and human-reaching tricks
-4. **Call** — Tap the phone number to call directly
-5. **Suggest** — Community submissions welcome (see Contributing)
+1. **Search** — type a company name (or part of a trick) into the search bar
+2. **Filter** — click a category chip to narrow the list; click it again to clear the filter
+3. **Expand** — click a company row to see the full trick steps, phone number, notes, and average hold time
+4. **Call** — tap the phone number to dial directly from a mobile device
+5. **Suggest** — use the form at the bottom of the page, or open a ["Suggest a company"](https://github.com/classthandstrategies-ai/SKIP_THE_BOT/issues/new?template=suggest_company.md) issue, or submit a PR that edits `src/data/companies.json` directly (see [CONTRIBUTING.md](CONTRIBUTING.md) for the schema)
 
 ## Project Structure
 
 ```
-skip-the-bot/
+SKIP_THE_BOT/
 ├── src/
-│   ├── components/         (React components)
+│   ├── components/
+│   │   ├── Header.jsx
+│   │   ├── SearchBar.jsx
+│   │   ├── CategoryChips.jsx
+│   │   ├── CompanyList.jsx
+│   │   ├── CompanyRow.jsx
+│   │   ├── LogoBadge.jsx
+│   │   ├── SuggestForm.jsx
+│   │   └── Footer.jsx
 │   ├── data/
-│   │   └── companies.json  (company directory)
+│   │   └── companies.json   # the company directory
 │   ├── App.jsx
 │   ├── main.jsx
 │   └── index.css
-├── public/                 (if any)
 ├── index.html
 ├── vite.config.js
-├── tailwind.config.js (if needed)
+├── vercel.json               # Vercel build/rewrite config
+├── eslint.config.js
+├── .prettierrc
 └── package.json
 ```
 
+## Testing
+
+CI (`.github/workflows/ci.yml`) runs `npm run lint` and `npm run build` on every push and pull request to `main`. There is no automated test suite wired into the npm scripts. The repository root also contains a handful of exploratory Playwright scripts (`test_*.mjs`, `final_test_matrix.mjs`, `final_comprehensive_test.mjs`) used for manual QA against a locally running dev server — they are not part of CI and are run directly with `node <script>.mjs` after starting `npm run dev`.
+
+## Deployment
+
+The repo includes a `vercel.json` with the build command, output directory, and an SPA rewrite rule, so it deploys cleanly on Vercel with no extra configuration. See [DEPLOYMENT.md](DEPLOYMENT.md) for step-by-step instructions covering the one-click deploy, the Vercel dashboard, and the Vercel CLI.
+
 ## Contributing
 
-Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on how to contribute to this project.
+Contributions are welcome, especially new companies and tricks. See [CONTRIBUTING.md](CONTRIBUTING.md) for the data schema, branch naming, and PR checklist, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+MIT — see [LICENSE](LICENSE).
 
-## Credits
+## Author
 
-- **Tips** — Community-sourced from real customer-service experiences
-- **Data** — Sourced from public customer-service best practices and community submissions
-- **Logos** — Fetched from an external logo service (Clearbit) with graceful fallback to initials badges
+Built by [Geetesh Parashar](https://github.com/classthandstrategies-ai), a student at VIT Bhopal.
